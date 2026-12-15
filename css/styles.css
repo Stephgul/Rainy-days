@@ -442,3 +442,12 @@ h1 {
 .page-card p {
   margin-bottom: 6px;
 }
+/* Accessibility improvement: visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 4px;
+}
